@@ -1,0 +1,37 @@
+[
+  {
+    "rule": "ssh_brute_force",
+    "severity": "HIGH",
+    "ip": "203.0.113.42",
+    "first_seen_utc": "2026-12-05T10:00:00+00:00",
+    "last_seen_utc": "2026-12-05T10:01:30+00:00",
+    "attempts": 7,
+    "peak_attempts_in_window": 7,
+    "window_seconds": 120,
+    "min_attempts": 6,
+    "usernames": [
+      "admin",
+      "root"
+    ],
+    "threat_intelligence": {
+      "status": "disabled"
+    }
+  },
+  {
+    "rule": "ssh_brute_force",
+    "severity": "HIGH",
+    "ip": "198.51.100.17",
+    "first_seen_utc": "2026-12-05T10:05:00+00:00",
+    "last_seen_utc": "2026-12-05T10:07:00+00:00",
+    "attempts": 6,
+    "peak_attempts_in_window": 6,
+    "window_seconds": 120,
+    "min_attempts": 6,
+    "usernames": [
+      "test"
+    ],
+    "threat_intelligence": {
+      "status": "disabled"
+    }
+  }
+]

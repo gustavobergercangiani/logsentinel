@@ -1,0 +1,4 @@
+2026-12-05T09:00:00-03:00 lab sshd[100]: Accepted password for alice from 192.0.2.10 port 53000 ssh2
+2026-12-05T09:01:00-03:00 lab sshd[101]: Failed password for alice from 192.0.2.10 port 53001 ssh2
+2026-12-05T09:05:00-03:00 lab sshd[102]: Failed password for alice from 192.0.2.10 port 53002 ssh2
+2026-12-05T09:10:00-03:00 lab sshd[103]: Failed password for bob from 2001:db8::10 port 53003 ssh2
