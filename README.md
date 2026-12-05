@@ -34,13 +34,14 @@ python -m venv .venv
 Ative o ambiente virtual:
 
 - Windows (PowerShell): `.\.venv\Scripts\Activate.ps1`
+- Windows (CMD): `.venv\Scripts\activate.bat`
 - Linux/macOS: `source .venv/bin/activate`
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-Substitua `SEU-USUARIO` pelo nome do proprietário do repositório após publicá-lo. Caso ainda não tenha o Git, também é possível extrair o ZIP e executar os comandos dentro da pasta do projeto.
+Caso não tenha o Git instalado, também é possível baixar o projeto em formato ZIP, extrair os arquivos e executar os comandos dentro da pasta do projeto.
 
 ## Teste rápido (sem API)
 
