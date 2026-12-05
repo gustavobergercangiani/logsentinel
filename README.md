@@ -1,5 +1,11 @@
 # LogSentinel
 
+
+[![CI](https://github.com/gustavobergercangiani/logsentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/gustavobergercangiani/logsentinel/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+
 Analisador de logs SSH em Python para identificar possíveis ataques de força bruta e consultar a reputação dos IPs suspeitos no AbuseIPDB.
 
 ## Sobre o projeto
